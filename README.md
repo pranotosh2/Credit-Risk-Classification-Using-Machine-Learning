@@ -15,14 +15,15 @@ Used label encoding(EDUCATION) and one hot encoding on categorical colums (GENDE
 # Machine Learning Model (XGBOOST, RANDOMFOREST, DECISIONTREE)
 XGBOOST gave the maximum accuracy approx 78%.
 # Hyperparameters Tuning On XGBOOST 
-param_grid={
+param_grid=
+{
     'colsample_bytree':[0.1,0.3,0.5,0.7,0.9],
     'learning_rate':[0.001,0.01,0.1,1],
     'max_depth':[3,5,8,10],
     'alpha':[1,10,100],
     'n_estimators':[10,50,100]
     
-    }
+}
 
 Best parameters are 
 
