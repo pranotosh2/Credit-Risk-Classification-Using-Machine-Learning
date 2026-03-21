@@ -7,11 +7,11 @@ Here used two dataset one from CBIL dataset  (51336, 54) and internal bank datas
 Remove the null values from two datasets and also remove those columns which hav more than 10k null values
 
 # Feature Engineering
-Divided the dataset into categorical and numerical columns.
-How the categorical columns associated with target column by chi2 test with p-value <=0.05.
-In the numerical columns use sequential VIF (Variation Inflation Factor) = 6 to check multicolinearity.
-And again test ANOVA with numerical columns and different class and set p-value as 0.05.
-Used label encoding(EDUCATION) and one hot encoding on categorical colums (GENDER ,MARITALSTATUS etc).
+* Divided the dataset into categorical and numerical columns.
+* How the categorical columns associated with target column by chi2 test with p-value <=0.05.
+* In the numerical columns use sequential VIF (Variation Inflation Factor) = 6 to check multicolinearity.
+* And again test ANOVA with numerical columns and different class and set p-value as 0.05.
+* Used label encoding(EDUCATION) and one hot encoding on categorical colums (GENDER ,MARITALSTATUS etc).
 # Machine Learning Model (XGBOOST, RANDOMFOREST, DECISIONTREE)
 XGBOOST gave the maximum accuracy approx 78%.
 # Hyperparameters Tuning On XGBOOST 
@@ -29,10 +29,12 @@ param_grid=
 
 Best parameters are 
 
-Train Accuracy: 0.8055927015541886
-Test Accuracy: 0.7801022227505052
+* Train Accuracy: 0.8055927015541886
+* Test Accuracy: 0.7801022227505052
+```
 colsample_bytree: 0.3
 learning_rate: 1
 max_depth: 3
 alpha: 10
 n_estimators: 100
+```
